@@ -1,5 +1,5 @@
 
-# Lezione 1
+# Lezione 1 - Preparazione
 
 Il gioco che vogliamo costruire è un gioco da tavolo in cui i giocatori collaborano per esplorare un luogo che non conoscono alla ricerca di un MacGuffin
 
@@ -121,8 +121,22 @@ npm i -g vite
 qundi andiamo ad inizializazre il progetto client:
 
 ```bash
-pnpm create vite client
+pnpm create vite client --template vanilla-ts
 ```
+
+>NOTA: l'opzione `--template vanilla-ts` seleziona automaticamente il template senza framework con TypeScript
+
+al termine del comando dovrebbe comparire il seguente messaggio:
+
+```bash
+Done. Now run:
+
+  cd client
+  pnpm install
+  pnpm run dev
+```
+
+per verificare che tutto sia andato a buon fine eseguiamo i tre comandi consigliati, aprendo il browser alla pagina [http://localhost:5173/](http://localhost:5173/) vedremo la nostra applicazione base con un bottone che incrementa un counter.
 
 <!-- Link Mapper -->
 [Git]: https://git-scm.com/downloads

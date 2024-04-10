@@ -18,3 +18,6 @@ Si parte da una breve lezione dove si prepara l'ambiente di lavoro e dove andrem
 Non ho dato molto spazio all'estetica in quanto non mi occupo di design, ho invece dato molto risalto alla parte di UX relativa all'esecuzione delle azioni di gioco.
 
 Per ogni passaggio ho motivato nei video le scelte fatte
+
+- [Lezione 1 - Preparazione](Lezione-01.md)
+- [Lezione 2 - Prendiamo confidenza](Lezione-02.md)
