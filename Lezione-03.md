@@ -641,6 +641,9 @@ async function bootstrap() {
   );
   await app.register(fastifyCookie, {
     secret: 'my-secret', // for cookies signature
+    parseOptions: {
+      path: '/', // fondamentale per poter leggere i cookie anche dal browser
+    },
   });
   await app.listen(3000);
 }
