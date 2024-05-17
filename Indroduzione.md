@@ -19,5 +19,8 @@ Non ho dato molto spazio all'estetica in quanto non mi occupo di design, ho inve
 
 Per ogni passaggio ho motivato nei video le scelte fatte
 
-- [Lezione 1 - Preparazione](Lezione-01.md)
-- [Lezione 2 - Prendiamo confidenza](Lezione-02.md)
+- [Lezione 1 - Preparazione](Lezione-01/Lezione-01.md)
+- [Lezione 2 - Prendiamo confidenza](Lezione-02/Lezione-02.md)
+- [Lezione 3 - Sporchiamoci le mani](Lezione-03/Lezione-03.md)
+- [Lezione 4 - Abbozziamo un client](Lezione-04/Lezione-04.md)
+- [Lezione 5 - Gestione dello stato](Lezione-05/Lezione-05.md)
