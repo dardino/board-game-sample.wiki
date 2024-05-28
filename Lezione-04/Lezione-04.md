@@ -1077,7 +1077,7 @@ inseriamo un NickName e clicchiamo su "Registrati"
 
 ![Immagine 1](./image_002.png)
 
-Ora possiamo provare con un altro browser a mettere lo stesso nickname e dovrebbe dare errore mentre non dovrebbe avere problemi utilizzando un nickname diverso.
+Ora possiamo provare con un altro browser a mettere lo stesso nickname e dovrebbe dare errore. Non dovrebbe invece avere problemi utilizzando un nickname diverso.
 
 Nella prossima lezione aggiungeremo la lista dei giocatori attivi e cominceremo a studiare un po' le regole del gioco.
 
